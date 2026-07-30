@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wanderly-cinematic-journeys.lovable.app/sitemap.xml
